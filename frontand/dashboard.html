@@ -1,0 +1,497 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#397b68">
+    <title>Saúde Mental no Ambiente Escolar</title>
+
+    <!-- CONEXÃO COM O CSS -->
+    <link rel="stylesheet" href="css/dashboard.css">
+
+    <!-- CONEXÃO COM O JAVASCRIPT -->
+    <script src="js/dashboard.js" defer></script>
+</head>
+
+<body>
+
+<header class="topbar">
+    <a href="#inicio" class="brand">🌱 Meu Espaço de Bem-Estar</a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        ☰
+    </button>
+
+    <nav class="main-nav" id="mainNav">
+        <a href="#inicio">Início</a>
+        <a href="#musicas">Músicas</a>
+        <a href="#fotos">Fotos</a>
+        <a href="#exercicios">Exercícios</a>
+        <a href="#lembrancas">Lembranças</a>
+        <a href="#agenda">Agenda</a>
+        <a href="#organizacao">Organização</a>
+        <a href="#emocoes">Emoções</a>
+        <a href="#corpo">Meu corpo</a>
+    </nav>
+</header>
+
+<main id="inicio">
+
+    <!-- APRESENTAÇÃO -->
+    <section class="welcome">
+        <div class="welcome-text">
+            <span class="eyebrow">SEU ESPAÇO DE ACOLHIMENTO</span>
+
+            <h1>
+                Cuide da sua mente,
+                <span>valorize sua vida!</span>
+            </h1>
+
+            <p>
+                Um espaço especial para aprender, cuidar das emoções,
+                organizar os estudos e descobrir maneiras de viver melhor.
+            </p>
+
+            <a href="#calma" class="primary-btn">
+                Quero cuidar de mim 💚
+            </a>
+        </div>
+
+        <div class="welcome-image">
+            <div class="image-note">
+                📚 Aprender também é cuidar de si!
+            </div>
+        </div>
+    </section>
+
+    <!-- ATALHOS -->
+    <section class="quick-grid">
+        <a href="#musicas" class="quick-card lavender">
+            <span>🎧</span>
+            <div>
+                <strong>Músicas</strong>
+                <small>Momentos tranquilos</small>
+            </div>
+        </a>
+
+        <a href="#fotos" class="quick-card peach">
+            <span>📸</span>
+            <div>
+                <strong>Minhas fotos</strong>
+                <small>Imagens especiais</small>
+            </div>
+        </a>
+
+        <a href="#agenda" class="quick-card mint">
+            <span>📅</span>
+            <div>
+                <strong>Minha agenda</strong>
+                <small>Organize seus estudos</small>
+            </div>
+        </a>
+
+        <a href="#emocoes" class="quick-card blue">
+            <span>💛</span>
+            <div>
+                <strong>Emoções</strong>
+                <small>Conheça seus sentimentos</small>
+            </div>
+        </a>
+    </section>
+
+    <!-- MÚSICAS -->
+    <section class="content-section" id="musicas">
+        <h2>🎵 Minhas músicas relaxantes</h2>
+        <p>
+            Escolha uma música do seu celular ou computador
+            para ouvir enquanto descansa.
+        </p>
+
+        <div class="personal-panel">
+            <label for="musicFile" class="upload-button">
+                🎧 Escolher música do dispositivo
+            </label>
+
+            <input type="file" id="musicFile" accept="audio/*">
+
+            <p id="musicName">Nenhuma música selecionada.</p>
+
+            <audio id="musicPlayer" controls></audio>
+
+            <button id="stopMusic" class="secondary-btn">
+                ⏹️ Parar música
+            </button>
+        </div>
+    </section>
+
+    <!-- FOTOS -->
+    <section class="content-section" id="fotos">
+        <h2>📸 Minhas fotos especiais</h2>
+        <p>
+            Escolha uma imagem que traga boas lembranças
+            ou transmita tranquilidade.
+        </p>
+
+        <div class="personal-panel">
+            <label for="photoFile" class="upload-button">
+                🖼️ Selecionar foto do meu dispositivo
+            </label>
+
+            <input type="file" id="photoFile" accept="image/*">
+
+            <div class="photo-preview-container">
+                <img id="photoPreview" alt="Foto selecionada">
+                <p id="photoMessage">Sua foto aparecerá aqui.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXERCÍCIOS -->
+    <section class="content-section" id="exercicios">
+        <h2>🏃 Exercícios para o bem-estar</h2>
+        <p>
+            Escolha uma atividade para movimentar o corpo
+            e fazer uma pausa na rotina.
+        </p>
+
+        <div class="activity-grid">
+
+            <article class="activity-card">
+                <span>🙆</span>
+                <h3>Alongamento</h3>
+                <p>Movimente os braços e relaxe os ombros suavemente.</p>
+                <button class="activity-button" data-exercise="alongamento">
+                    Começar
+                </button>
+            </article>
+
+            <article class="activity-card">
+                <span>🚶</span>
+                <h3>Caminhada</h3>
+                <p>Caminhe por alguns minutos em um local seguro.</p>
+                <button class="activity-button" data-exercise="caminhada">
+                    Começar
+                </button>
+            </article>
+
+            <article class="activity-card">
+                <span>🌬️</span>
+                <h3>Respiração</h3>
+                <p>Faça uma pausa e respire confortavelmente.</p>
+                <button class="activity-button" data-exercise="respiracao">
+                    Começar
+                </button>
+            </article>
+
+            <article class="activity-card">
+                <span>💃</span>
+                <h3>Dança</h3>
+                <p>Escolha uma música e movimente-se de forma agradável.</p>
+                <button class="activity-button" data-exercise="danca">
+                    Começar
+                </button>
+            </article>
+
+        </div>
+
+        <div class="exercise-result" id="exerciseResult" aria-live="polite">
+            Escolha uma atividade para começar! 🌿
+        </div>
+    </section>
+
+    <!-- RESPIRAÇÃO -->
+    <section class="calm-section" id="calma">
+        <div class="calm-layout">
+            <div>
+                <span class="eyebrow">UM MOMENTO PARA VOCÊ</span>
+                <h2>Vamos respirar juntos?</h2>
+
+                <p>
+                    Acompanhe o círculo. Inspire quando ele crescer
+                    e solte o ar quando ele diminuir, sem forçar.
+                </p>
+
+                <button class="primary-btn" id="breathButton">
+                    Começar exercício
+                </button>
+
+                <p class="calm-tip">
+                    Se sentir tontura ou desconforto, pare e respire normalmente.
+                </p>
+            </div>
+
+            <div class="breathing-area">
+                <div class="breathing-circle" id="breathingCircle">
+                    <span id="breathText">Pronto?</span>
+                </div>
+
+                <p id="breathCount">Faça no seu ritmo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEMBRANÇAS -->
+    <section class="content-section" id="lembrancas">
+        <h2>🌻 Lembre-se de momentos felizes</h2>
+        <p>
+            Guarde momentos especiais que fizeram você sorrir.
+            Pequenas lembranças também são importantes!
+        </p>
+
+        <div class="personal-panel">
+            <form id="memoryForm">
+
+                <label for="memoryText">
+                    Qual momento feliz você gostaria de guardar?
+                </label>
+
+                <textarea
+                    id="memoryText"
+                    placeholder="Ex.: Um passeio com minha família..."
+                    maxlength="300"
+                    required
+                ></textarea>
+
+                <label for="memoryDate">Data da lembrança</label>
+
+                <input type="date" id="memoryDate" required>
+
+                <button type="submit" class="primary-btn">
+                    💚 Guardar lembrança
+                </button>
+            </form>
+
+            <div id="memoryList" class="memory-list"></div>
+        </div>
+    </section>
+
+    <!-- AGENDA -->
+    <section class="content-section" id="agenda">
+        <h2>📅 Minha agenda de estudos</h2>
+        <p>
+            Organize suas atividades, horários e momentos de descanso.
+        </p>
+
+        <div class="agenda-layout">
+
+            <form class="agenda-form" id="agendaForm">
+                <h3>Adicionar atividade</h3>
+
+                <label for="taskName">Nome da atividade</label>
+                <input
+                    id="taskName"
+                    type="text"
+                    placeholder="Ex.: Estudar matemática"
+                    required
+                >
+
+                <label for="taskDate">Data</label>
+                <input id="taskDate" type="date" required>
+
+                <label for="taskTime">Horário</label>
+                <input id="taskTime" type="time" required>
+
+                <label for="taskSubject">Categoria</label>
+                <select id="taskSubject">
+                    <option>Estudos</option>
+                    <option>Leitura</option>
+                    <option>Trabalho escolar</option>
+                    <option>Pausa e descanso</option>
+                    <option>Outro</option>
+                </select>
+
+                <button type="submit" class="primary-btn form-submit">
+                    Adicionar à agenda +
+                </button>
+
+                <small class="privacy-note">
+                    As atividades ficam salvas neste navegador.
+                </small>
+            </form>
+
+            <div class="agenda-list-panel">
+                <div class="agenda-list-title">
+                    <h3>Minhas atividades</h3>
+                    <span id="taskTotal">0 atividades</span>
+                </div>
+
+                <ul id="taskList" class="task-list">
+                    <li class="empty-state">
+                        Sua agenda está vazia. 🌿
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ORGANIZAÇÃO -->
+    <section class="content-section" id="organizacao">
+        <h2>📚 Dicas para organizar minha rotina</h2>
+        <p>
+            Pequenas atitudes podem deixar os estudos mais tranquilos.
+        </p>
+
+        <div class="tips-grid">
+
+            <article class="tip-card">
+                <span>📅</span>
+                <h3>Planeje seu dia</h3>
+                <p>Organize seus horários e anote o que precisa fazer.</p>
+            </article>
+
+            <article class="tip-card">
+                <span>🎯</span>
+                <h3>Defina prioridades</h3>
+                <p>Comece pelas atividades mais importantes.</p>
+            </article>
+
+            <article class="tip-card">
+                <span>⏰</span>
+                <h3>Faça pausas</h3>
+                <p>Reserve pequenos intervalos entre os estudos.</p>
+            </article>
+
+            <article class="tip-card">
+                <span>📝</span>
+                <h3>Anote tarefas</h3>
+                <p>Use sua agenda para acompanhar as atividades.</p>
+            </article>
+
+            <article class="tip-card">
+                <span>🧹</span>
+                <h3>Organize seu espaço</h3>
+                <p>Deixe seus materiais de estudo ao alcance.</p>
+            </article>
+
+            <article class="tip-card">
+                <span>🌱</span>
+                <h3>Respeite seu ritmo</h3>
+                <p>Aprender leva tempo. Não se compare com os outros.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- EMOÇÕES -->
+    <section class="content-section" id="emocoes">
+        <h2>💛 Conhecendo minhas emoções</h2>
+
+        <p>
+            Clique em uma emoção para descobrir sua função,
+            entender o que você sente e aprender a lidar com ela.
+        </p>
+
+        <div class="emotion-grid">
+
+            <button class="emotion-choice joy" data-emotion="alegria">
+                <span>😊</span>
+                <strong>Alegria</strong>
+                <small>Conhecer emoção</small>
+            </button>
+
+            <button class="emotion-choice sadness" data-emotion="tristeza">
+                <span>😢</span>
+                <strong>Tristeza</strong>
+                <small>Conhecer emoção</small>
+            </button>
+
+            <button class="emotion-choice fear" data-emotion="medo">
+                <span>😨</span>
+                <strong>Medo</strong>
+                <small>Conhecer emoção</small>
+            </button>
+
+            <button class="emotion-choice anger" data-emotion="raiva">
+                <span>😠</span>
+                <strong>Raiva</strong>
+                <small>Conhecer emoção</small>
+            </button>
+
+            <button class="emotion-choice anxiety" data-emotion="ansiedade">
+                <span>😟</span>
+                <strong>Ansiedade</strong>
+                <small>Conhecer emoção</small>
+            </button>
+
+        </div>
+
+        <div id="emotionDetails" class="emotion-details" aria-live="polite">
+            <div class="emotion-animation">💚</div>
+            <h3>Suas emoções merecem atenção!</h3>
+            <p>Escolha uma emoção acima para descobrir mais sobre ela.</p>
+        </div>
+    </section>
+
+    <!-- CUIDADOS COM O CORPO -->
+    <section class="content-section body-section" id="corpo">
+        <h2>🌿 Como cuidar do meu corpo?</h2>
+        <p>
+            Cuidar do corpo também é uma forma de cuidar da saúde mental.
+        </p>
+
+        <div class="body-grid">
+
+            <article>
+                <span>💧</span>
+                <h3>Hidratação</h3>
+                <p>Beba água ao longo do dia.</p>
+            </article>
+
+            <article>
+                <span>🥗</span>
+                <h3>Alimentação</h3>
+                <p>Tenha uma alimentação variada e equilibrada.</p>
+            </article>
+
+            <article>
+                <span>😴</span>
+                <h3>Sono</h3>
+                <p>Tenha uma rotina de descanso.</p>
+            </article>
+
+            <article>
+                <span>🚶</span>
+                <h3>Movimento</h3>
+                <p>Pratique atividades físicas agradáveis.</p>
+            </article>
+
+            <article>
+                <span>🪥</span>
+                <h3>Higiene</h3>
+                <p>Cuide da higiene diariamente.</p>
+            </article>
+
+            <article>
+                <span>🤝</span>
+                <h3>Amizades</h3>
+                <p>Converse e mantenha boas relações.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- MENSAGEM DE ACOLHIMENTO -->
+    <section class="help-banner">
+        <span>💚</span>
+
+        <div>
+            <h2>Você não precisa resolver tudo sozinho.</h2>
+
+            <p>
+                Converse com um adulto de confiança, professor,
+                orientador escolar ou profissional de saúde quando precisar.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>🌱 Saúde Mental no Ambiente Escolar- Ceti Elon Machado Moita</p>
+    <small>Bem-estar, aprendizagem e qualidade de vida.</small>
+</footer>
+
+</body>
+</html>

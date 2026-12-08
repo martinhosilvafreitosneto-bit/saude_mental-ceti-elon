@@ -1,0 +1,989 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 85px;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #fbfaf6;
+    color: #253b36;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Nunito', sans-serif;
+    line-height: 1.3;
+}
+
+button, input, textarea, select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* =====================================
+   MENU SUPERIOR
+===================================== */
+
+.topbar {
+    background: #ffffff;
+    padding: 17px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+.brand {
+    color: #286653;
+    font-family: 'Nunito', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.main-nav a {
+    color: #52675e;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.main-nav a:hover {
+    color: #397b68;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    color: #286653;
+}
+
+/* =====================================
+   BOTÕES
+===================================== */
+
+.primary-btn {
+    display: inline-block;
+    background: #397b68;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: #286653;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: #e8f4ee;
+    color: #286653;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 12px;
+    font-weight: 700;
+}
+
+/* =====================================
+   INÍCIO
+===================================== */
+
+.welcome {
+    width: 90%;
+    max-width: 1120px;
+    margin: auto;
+    padding: 65px 0 45px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+.eyebrow {
+    color: #397b68;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.welcome h1 {
+    font-size: clamp(34px, 4vw, 52px);
+    margin: 15px 0;
+}
+
+.welcome h1 span {
+    color: #397b68;
+}
+
+.welcome-text p {
+    color: #65756f;
+    margin-bottom: 25px;
+}
+
+.welcome-image {
+    height: 340px;
+    border-radius: 25px;
+    position: relative;
+    background:
+        linear-gradient(#00000008, #00000025),
+        url('https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=1200&q=85')
+        center/cover;
+}
+
+.image-note {
+    position: absolute;
+    left: 20px;
+    bottom: 20px;
+    background: white;
+    padding: 11px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* =====================================
+   ATALHOS
+===================================== */
+
+.quick-grid {
+    width: 90%;
+    max-width: 1120px;
+    margin: auto;
+    padding-bottom: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.quick-card {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 18px;
+    border-radius: 16px;
+    color: #253b36;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.quick-card:hover {
+    transform: translateY(-4px);
+}
+
+.quick-card > span {
+    font-size: 27px;
+}
+
+.quick-card strong,
+.quick-card small {
+    display: block;
+}
+
+.quick-card strong {
+    font-size: 13px;
+}
+
+.quick-card small {
+    font-size: 11px;
+    color: #65756f;
+}
+
+.lavender { background: #f0edfa; }
+.peach { background: #fbefe8; }
+.mint { background: #e8f4ee; }
+.blue { background: #eaf1f7; }
+
+/* =====================================
+   SEÇÕES
+===================================== */
+
+.content-section {
+    width: 90%;
+    max-width: 1120px;
+    margin: auto;
+    padding: 45px 0;
+}
+
+.content-section h2,
+.calm-layout h2 {
+    font-size: 29px;
+    margin-bottom: 12px;
+}
+
+.content-section > p {
+    color: #65756f;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   PAINÉIS
+===================================== */
+
+.personal-panel {
+    background: white;
+    border: 1px solid #e5ebe6;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px #00000008;
+}
+
+.upload-button {
+    display: inline-block;
+    background: #e8f4ee;
+    color: #286653;
+    padding: 13px 20px;
+    border-radius: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.upload-button:hover {
+    background: #d6ebdf;
+}
+
+input[type="file"] {
+    display: block;
+    margin: 15px 0;
+    max-width: 100%;
+}
+
+#musicName,
+#photoMessage {
+    color: #65756f;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+#musicPlayer {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 15px 0;
+}
+
+.photo-preview-container {
+    text-align: center;
+    color: #65756f;
+}
+
+#photoPreview {
+    display: none;
+    width: 100%;
+    max-width: 550px;
+    max-height: 380px;
+    object-fit: contain;
+    margin: 20px auto;
+    border-radius: 18px;
+}
+
+/* =====================================
+   EXERCÍCIOS
+===================================== */
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.activity-card {
+    background: white;
+    padding: 20px;
+    border-radius: 17px;
+    border: 1px solid #e5ebe6;
+    transition: .3s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000010;
+}
+
+.activity-card > span {
+    font-size: 34px;
+}
+
+.activity-card h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.activity-card p {
+    color: #65756f;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.activity-button {
+    background: #397b68;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.activity-button:hover {
+    background: #286653;
+}
+
+.exercise-result {
+    margin-top: 20px;
+    padding: 22px;
+    background: #e8f4ee;
+    border-radius: 15px;
+    color: #286653;
+    text-align: center;
+}
+
+.exercise-result h3 {
+    margin-bottom: 8px;
+}
+
+/* =====================================
+   RESPIRAÇÃO
+===================================== */
+
+.calm-section {
+    background: #eaf4ee;
+    padding: 50px 0;
+}
+
+.calm-layout {
+    width: 90%;
+    max-width: 1120px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+.calm-layout p {
+    color: #65756f;
+    margin: 15px 0;
+}
+
+.calm-tip {
+    font-size: 12px;
+}
+
+.breathing-area {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px;
+}
+
+.breathing-circle {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        white 48%,
+        #c8e5d5 49% 68%,
+        #a5d0ba 69%
+    );
+    box-shadow: 0 0 0 15px #d9eee2;
+    display: grid;
+    place-items: center;
+    color: #286653;
+    font-weight: 800;
+    font-size: 19px;
+    transition: transform 4s ease-in-out;
+}
+
+.breathing-circle.inhale {
+    transform: scale(1.2);
+}
+
+.breathing-circle.exhale {
+    transform: scale(.85);
+}
+
+/* =====================================
+   LEMBRANÇAS
+===================================== */
+
+#memoryForm label {
+    display: block;
+    margin: 12px 0 6px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+#memoryText {
+    width: 100%;
+    min-height: 100px;
+    padding: 13px;
+    border: 1px solid #dce5df;
+    border-radius: 12px;
+    resize: vertical;
+}
+
+#memoryDate {
+    display: block;
+    padding: 11px;
+    border: 1px solid #dce5df;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.memory-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.memory-card {
+    background: #fff8e8;
+    border-left: 5px solid #e7c66d;
+    padding: 17px;
+    border-radius: 12px;
+    overflow-wrap: anywhere;
+    animation: aparecer .5s ease;
+}
+
+.memory-card p {
+    margin: 8px 0;
+}
+
+.memory-card small {
+    color: #65756f;
+}
+
+.memory-card button {
+    display: block;
+    margin-top: 10px;
+    border: none;
+    background: #f5e5c5;
+    color: #745b2c;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+/* =====================================
+   AGENDA
+===================================== */
+
+.agenda-layout {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 20px;
+}
+
+.agenda-form,
+.agenda-list-panel {
+    background: white;
+    border: 1px solid #e5ebe6;
+    border-radius: 18px;
+    padding: 23px;
+}
+
+.agenda-form label {
+    display: block;
+    font-size: 12px;
+    font-weight: 700;
+    margin: 12px 0 5px;
+}
+
+.agenda-form input,
+.agenda-form select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #e5ebe6;
+    border-radius: 9px;
+}
+
+.form-submit {
+    width: 100%;
+    margin-top: 18px;
+}
+
+.privacy-note {
+    display: block;
+    color: #65756f;
+    font-size: 10px;
+    margin-top: 10px;
+}
+
+.agenda-list-title {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.agenda-list-title span {
+    color: #65756f;
+    font-size: 11px;
+}
+
+.task-list {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 0;
+    border-top: 1px solid #e5ebe6;
+}
+
+.task-item input {
+    accent-color: #397b68;
+}
+
+.task-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.task-details strong,
+.task-details small {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.task-details strong {
+    font-size: 13px;
+}
+
+.task-details small {
+    color: #65756f;
+    font-size: 11px;
+}
+
+.task-item.done strong {
+    text-decoration: line-through;
+    color: #8a9992;
+}
+
+.delete-task {
+    border: none;
+    background: #fff1ee;
+    color: #a34e40;
+    padding: 8px;
+    border-radius: 8px;
+    font-size: 11px;
+}
+
+.empty-state {
+    color: #65756f;
+    padding: 20px 0;
+    font-size: 13px;
+}
+
+/* =====================================
+   DICAS DE ORGANIZAÇÃO
+===================================== */
+
+.tips-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 22px;
+}
+
+.tip-card {
+    background: white;
+    padding: 20px;
+    border-radius: 17px;
+    border: 1px solid #e5ebe6;
+    transition: .3s;
+}
+
+.tip-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #00000010;
+}
+
+.tip-card > span {
+    font-size: 32px;
+}
+
+.tip-card h3 {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+.tip-card p {
+    font-size: 12px;
+    color: #65756f;
+}
+
+/* =====================================
+   EMOÇÕES
+===================================== */
+
+.emotion-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+}
+
+.emotion-choice {
+    border: 0;
+    border-radius: 17px;
+    padding: 20px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+    color: #253b36;
+    transition: .3s;
+}
+
+.emotion-choice:hover {
+    transform: translateY(-6px) scale(1.02);
+}
+
+.emotion-choice:focus-visible {
+    outline: 3px solid #397b68;
+    outline-offset: 3px;
+}
+
+.emotion-choice span {
+    font-size: 42px;
+}
+
+.emotion-choice strong {
+    font-size: 16px;
+}
+
+.emotion-choice small {
+    font-size: 11px;
+}
+
+.joy { background: #fff5d9; }
+.sadness { background: #e7f0fb; }
+.fear { background: #f0eafa; }
+.anger { background: #fbe8e4; }
+.anxiety { background: #e6f3eb; }
+
+.emotion-details {
+    margin-top: 25px;
+    padding: 30px;
+    background: white;
+    border-radius: 20px;
+    border: 1px solid #e5ebe6;
+    box-shadow: 0 8px 25px #00000008;
+    text-align: center;
+    animation: aparecer .5s ease;
+}
+
+.emotion-details h3 {
+    font-size: 23px;
+    color: #286653;
+    margin: 12px 0;
+}
+
+.emotion-details p {
+    color: #65756f;
+    margin: 10px 0;
+}
+
+.emotion-animation {
+    font-size: 65px;
+    animation: flutuar 2s infinite ease-in-out;
+}
+
+.emotion-tip {
+    background: #e8f4ee;
+    padding: 18px;
+    border-radius: 14px;
+    margin-top: 18px;
+    color: #286653;
+    text-align: left;
+}
+
+.emotion-tip h4 {
+    margin-bottom: 8px;
+}
+
+.emotion-tip ul {
+    padding-left: 20px;
+}
+
+.emotion-tip li {
+    margin: 7px 0;
+}
+
+/* =====================================
+   CUIDADOS COM O CORPO
+===================================== */
+
+.body-section {
+    background: #f1f6f2;
+    padding: 45px 5%;
+    max-width: none;
+    width: 100%;
+}
+
+.body-section h2,
+.body-section > p,
+.body-grid {
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.body-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.body-grid article {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+}
+
+.body-grid article > span {
+    font-size: 30px;
+}
+
+.body-grid h3 {
+    margin: 8px 0;
+    font-size: 16px;
+}
+
+.body-grid p {
+    font-size: 12px;
+    color: #65756f;
+}
+
+/* =====================================
+   MENSAGEM FINAL
+===================================== */
+
+.help-banner {
+    width: 90%;
+    max-width: 1120px;
+    margin: 45px auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: #e5f1e9;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.help-banner > span {
+    font-size: 38px;
+}
+
+.help-banner h2 {
+    font-size: 20px;
+}
+
+.help-banner p {
+    color: #65756f;
+    font-size: 13px;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: white;
+    color: #65756f;
+    font-size: 12px;
+}
+
+footer p {
+    font-weight: 800;
+    color: #253b36;
+}
+
+/* =====================================
+   ANIMAÇÕES
+===================================== */
+
+@keyframes flutuar {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   RESPONSIVIDADE - TABLETS
+===================================== */
+
+@media (max-width: 1000px) {
+    .main-nav {
+        gap: 9px;
+    }
+
+    .main-nav a {
+        font-size: 10px;
+    }
+
+    .emotion-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .activity-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* =====================================
+   RESPONSIVIDADE - CELULARES
+===================================== */
+
+@media (max-width: 700px) {
+
+    .topbar {
+        padding: 14px 5%;
+    }
+
+    .brand {
+        font-size: 15px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        box-shadow: 0 8px 15px #00000012;
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+        width: 100%;
+        padding: 7px 0;
+    }
+
+    .welcome {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+        gap: 25px;
+    }
+
+    .welcome-image {
+        height: 240px;
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .calm-layout,
+    .agenda-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-preview-container img {
+        max-width: 100%;
+    }
+
+    .emotion-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tips-grid,
+    .body-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .memory-list {
+        grid-template-columns: 1fr;
+    }
+
+    .help-banner {
+        align-items: flex-start;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .quick-grid,
+    .activity-grid,
+    .tips-grid,
+    .body-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .content-section h2 {
+        font-size: 24px;
+    }
+
+    .emotion-details {
+        padding: 18px;
+    }
+}
